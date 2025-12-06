@@ -75,6 +75,7 @@ public class LC1071 {
 		//String result = solution.gcdOfStrings("ABCABC", "ABC");
 		String result = solution.gcdOfStrings("ABABAB", "ABAB");
 		System.out.println("The result is " + result);
+		
 
 	}
 
