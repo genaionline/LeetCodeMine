@@ -73,7 +73,7 @@ public class LC1071 {
 
 		LC1071 solution = new LC1071();
 		//String result = solution.gcdOfStrings("ABCABC", "ABC");
-		String result = solution.gcdOfStrings("ABABAB", "ABAB");
+		String result = solution.gcdOfStrings("ABABAB", "AB");
 		System.out.println("The result is " + result);
 		
 
